@@ -1,117 +1,67 @@
-# Append - Food Ordering Behavior Website
 
-A professional, responsive website template built with Flask and Bootstrap 5, featuring an interactive Tableau dashboard for food ordering behavior analysis.
+# Food Ordering Analytics Dashboard
+<img width="1456" height="945" alt="Screenshot 2026-07-05 at 9 05 16 PM" src="https://github.com/user-attachments/assets/f1804f7b-b7f1-4f8b-821b-55b189f5ffe9" />
 
-## 📁 Project Structure
+## Project Overview
 
-```
-sai/
-└── src/
-    ├── .vscode/
-    │   └── settings.json       # VS Code configuration
-    ├── assets/
-    │   ├── css/
-    │   │   └── style.css       # Main stylesheet
-    │   └── js/
-    │       └── app.js          # Main JavaScript file
-    ├── index.html              # Home page
-    ├── about.html              # About page
-    ├── dashboard.html          # Dashboard/Portfolio page
-    ├── story.html              # Story/Blog page
-    ├── app.py                  # Flask application
-    └── readme.md               # This file
-```
+This project analyzes food ordering behavior using Tableau.
 
-## 🚀 Features
+This project focuses on uncovering the key factors that influence housing prices and sales trends by analyzing a comprehensive dataset of food ordering behavior.
 
-- **Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
-- **Interactive Dashboard** - Tableau embedded dashboard for data visualization
-- **Modern UI** - Built with Bootstrap 5 and custom CSS
-- **Smooth Navigation** - Hash-based page navigation with smooth scrolling
-- **Professional Layout** - Multiple sections including hero, about, services, testimonials, and more
+### Dashboard KPIs
 
-## 📋 Requirements
+- Total Orders
+- Total Revenue
+- Average Order Value
+- Average Delivery Time
 
-- Python 3.7+
-- Flask
-- Modern web browser (Chrome, Firefox, Safari, Edge)
+### Visualizations
 
-## 🔧 Installation & Setup
+- Orders by City
 
-1. Navigate to the src folder:
-```bash
-cd sai/src
-```
+ <img width="608" height="448" alt="Screenshot 2026-07-05 at 5 07 50 PM" src="https://github.com/user-attachments/assets/970636cc-3d4d-49c5-8991-ba735f475c3d" />
 
-2. Install Flask:
-```bash
-pip install flask
-```
 
-3. Run the Flask application:
-```bash
-python app.py
-```
+- Revenue by City
+  
+  <img width="552" height="728" alt="Screenshot 2026-07-05 at 8 58 52 PM" src="https://github.com/user-attachments/assets/c5a90fb1-0260-4004-9da3-20cf57f0f876" />
 
-4. Open your browser and visit:
-```
-http://127.0.0.1:5000
-```
+- Orders by Cuisine
 
-## 📄 Pages
+  <img width="749" height="722" alt="Screenshot 2026-07-05 at 8 59 23 PM" src="https://github.com/user-attachments/assets/a6c444c5-f976-4da8-8a11-a7388e46bbfe" />
 
-- **index.html** - Main landing page with hero section, services, and testimonials
-- **about.html** - Detailed information about services
-- **dashboard.html** - Interactive dashboard with Tableau visualization
-- **story.html** - Blog/Story posts section
+- Revenue by Cuisine
+  
+  <img width="197" height="165" alt="Screenshot 2026-07-05 at 8 59 36 PM" src="https://github.com/user-attachments/assets/dd5d1a53-71b1-4cf4-878c-86470bdd65f6" />
 
-## 🎨 Customization
+- Orders by Meal Type
 
-### Colors & Fonts
-Edit `assets/css/style.css` to customize:
-- Color scheme
-- Typography
-- Spacing and layout
-- Responsive breakpoints
+  <img width="196" height="179" alt="Screenshot 2026-07-05 at 4 59 46 PM" src="https://github.com/user-attachments/assets/b5ed1215-6480-42f9-9d43-14c7f27ff091" />
 
-### Navigation
-Update menu links in HTML files to add/modify navigation items
+- Customer Age Distribution
 
-### Content
-Simply edit the HTML files to update:
-- Text content
-- Images
-- Section information
-- Links
+<img width="604" height="421" alt="Screenshot 2026-07-05 at 4 58 22 PM" src="https://github.com/user-attachments/assets/8d39e740-2936-4920-aee7-8e296746ab6f" />
 
-## 📦 Technologies Used
+## Tools Used
 
-- **Flask** - Web framework for Python
-- **Bootstrap 5** - CSS framework
-- **Tableau** - Data visualization
-- **JavaScript** - Interactive features
-- **CSS3** - Styling and animations
+- Tableau Public
+- GitHub
 
-## 📝 License
+## Dataset
 
-This template is based on the Append Bootstrap template by BootstrapMade.
-For more information, visit: https://bootstrapmade.com/append-bootstrap-website-template/
+Food Ordering Behavior Dataset
 
-## 👨‍💻 Author
+## Dashboard Preview
 
-Created for food ordering behavior analysis and demonstration purposes.
+<img width="1456" height="945" alt="Screenshot 2026-07-05 at 9 05 16 PM" src="https://github.com/user-attachments/assets/f1804f7b-b7f1-4f8b-821b-55b189f5ffe9" />
 
-## 📞 Support
+## Use Links
+- Github Repo: [GitHub Repository](https://github.com/lavanya-rentachinthala/Food-_ordering_analytics_dashboards)
+- Tableau Public Profile: [View Tableau Public Profile](https://public.tableau.com/app/profile/lavanya.rentachinthala/vizzes)
+- Tableau Dashboard: [View Dashboard](https://public.tableau.com/app/profile/lavanya.rentachinthala/viz/FoodOrderingDashboard_17833090744440/Dashboard1)
+- Tableau Story: [View Story](https://public.tableau.com/app/profile/lavanya.rentachinthala/viz/FoodOrderBehaviour/Story1)
+- Demo Video: [View Video](https://drive.google.com/file/d/1BKX6WRAC_Dwf1ZElA7sBiYwE7JLiaYmm/view?usp=drivesdk)
+## Author
 
-For issues or questions, please refer to the Flask documentation:
-- https://flask.palletsprojects.com/
-
-## 🔗 Useful Links
-
-- Flask Documentation: https://flask.palletsprojects.com/
-- Bootstrap Documentation: https://getbootstrap.com/
-- Tableau Public: https://public.tableau.com/
-
----
-
-**Last Updated:** July 10, 2026
+- Lavanya Rentachintala
+- Saranya Rentachintala
